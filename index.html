@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Streaming | Mary Grace Jackson</title>
+    <!--STYLESHEETS-->
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <!--GOOGLE FONT-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap" rel="stylesheet">
+
+    <!--OPEN GRAPH TAGS-->
+    <meta property="og:title" content="Live Streaming | Mary Grace Jackson">
+    <meta property="og:description" content="Join me for gaming, livestreams, and highlights.">
+    <meta property="og:image" content="https://murphy-grace.github.io/1720-tagalong/images/opengraph.jpg">
+    <meta property="og:url" content="https://murphy-grace.github.io/1720-tagalong/">
+    <meta property="og:type" content="website">
+
+
+    <!-- FAV ICON LINKS -->
+    <link rel="icon" type="image/png" href="/1720-tagalong/favicon-96x96.png" sizes="96x96">
+    <link rel="icon" type="image/svg+xml" href="/1720-tagalong/favicon.svg">
+    <link rel="shortcut icon" href="/1720-tagalong/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/1720-tagalong/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-title" content="ImaryGGrace">
+    <link rel="manifest" href="/1720-tagalong/site.webmanifest">
+
+    <!--SCRIPTS-->
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/year.js" defer></script>
+
+
+</head>
+
+<body>
+    <header>
+        <img src="images/controller.svg" alt="Gaming Controller Logo" width="24" height="24">
+        <span>Mary Grace Jackson</span>
+        <button id="hamburger" class="hamburger" aria-label="Nav Link Button"></button>
+    </header>
+    <nav id="navbar">
+        <ul>
+            <li class="active"><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="#highlights">Stream Highlights</a></li>
+            <li><a href="https://www.twitch.tv/imaryggrace">Twitch</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>Live Streaming</h1>
+        <div class="hero">
+            <picture>
+                <source media="(min-width: 1000px)" srcset="images/hero-large.webp">
+                <source media="(min-width: 600px)" srcset="images/hero-medium.webp">
+                <img src="images/hero-small.webp" alt="Mary Grace live streaming gameplay">
+            </picture>
+            <a href="https://www.twitch.tv/imaryggrace" class="cta">Join the Stream</a>
+        </div>
+        <h2 id="highlights">A Glimpse Into My Streams</h2>
+
+        <video controls poster="images/poster.jpg">
+            <source src="videos/gaming.mp4" type="video/mp4">
+            <source src="videos/gaming.webm" type="video/webm">
+
+            <track src="videos/english.vtt" kind="subtitles" srclang="en" label="English" default>
+
+            <track src="videos/russian.vtt" kind="subtitles" srclang="ru" label="Russian">
+        </video>
+        <details>
+            <summary>Video Transcript</summary>
+            <p>Now go use that charm, Mattia.</p>
+            <p>Yeah, let's dance! We're dancing with the iguana.</p>
+            <p>Oh my gosh! Get back here!</p>
+            <p>Come on, little bud. There she is.</p>
+            <p>Oh, look at you! Now why'd you do it?</p>
+            <p>Thank you, Jason. Fast little *****. Why?</p>
+            <p>Now, did she send on you? What? Never mind.</p>
+            <p>Now don't do that again. Wait! You scared me.</p>
+            <p>Do I smell? Promise? Okay.</p>
+        </details>
+    </main>
+
+    <footer>
+        <div class="social">
+            <a href="https://www.youtube.com/" target="_blank"><img src="images/YouTube-Logo.wine.svg"
+                    alt="YouTube Icon" width="16" height="16"></a>
+            <a href="https://discord.com/" target="_blank"><img src="images/discord-icon.svg" alt="Discord Icon"
+                    width="16" height="16"></a>
+            <a href="https://www.twitch.tv/" target="_blank"><img src="images/logo-twitch.svg" alt="Twitch Icon"
+                    width="16" height="16"></a>
+            <a href="https://www.tiktok.com/" target="_blank"><img src="images/TikTok-Icon.wine.svg" alt="TikTok Icon"
+                    width="16" height="16"></a>
+            <a href="https://www.linkedin.com/" target="_blank">
+                <img src="images/linkedin.svg" alt="LinkedIn Icon" width="16" height="16">
+            </a>
+            <a href="https://github.com/" target="_blank">
+                <img src="images/github.svg" alt="GitHub Icon" width="16" height="16">
+            </a>
+        </div>
+        <p>&copy; <span id="currentyear"></span> &bull; Mary Grace Jackson | DWDD1720</p>
+    </footer>
+</body>
+
+</html>
